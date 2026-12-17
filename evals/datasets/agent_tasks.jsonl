@@ -1,1 +1,3 @@
-{"task":"Summarize a customer support ticket","expected_capabilities":["summarization","grounded_response"]}
+{"task":"Analyze all unresolved high-priority support tickets, identify recurring issues, prepare a management summary and draft follow-up emails for affected customers.","expected_capabilities":["tool_calling","analysis","summarization","approval"]}
+{"task":"Generate a management report for open tickets","expected_capabilities":["tool_calling","report_generation"]}
+{"task":"Analyze ticket trends for billing issues","expected_capabilities":["tool_calling","analysis","summarization"]}
