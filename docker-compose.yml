@@ -19,6 +19,9 @@ services:
     build: .
     environment:
       DATABASE_URL: postgresql+psycopg://opspilot:opspilot@db:5432/opspilot
+      LLM_PROVIDER: ollama
+      LLM_MODEL: llama3.1
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
     ports:
       - "8000:8000"
     depends_on:
